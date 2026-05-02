@@ -1,0 +1,8 @@
+.env
+*.session
+*.session-journal
+keep_ids.txt
+__pycache__/
+.venv/
+venv/
+chats_snapshot.json
